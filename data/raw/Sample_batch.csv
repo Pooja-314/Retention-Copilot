@@ -1,0 +1,204 @@
+﻿customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn,PromptInput,CustomerFeedback
+7590-VHVEG,Female,0,Yes,No,1,No,No phone service,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,29.85,29.85,No,"Write a realistic customer feedback based on this profile:
+Churn: No
+Tenure: 1 months
+Contract type: Month-to-month
+Monthly Charges: $29.85
+Internet Service: DSL
+Payment Method: Electronic check","I have been using the DSL internet service from this provider for the past month and so far, I am satisfied with the service. The connection has been reliable and the speed is sufficient for my needs. The monthly charges are reasonable at $29.85 and I appreciate the convenience of paying through electronic check. Overall, I have had a positive experience and would recommend this provider to others."
+5575-GNVDE,Male,0,No,No,34,Yes,No,DSL,Yes,No,Yes,No,No,No,One year,No,Mailed check,56.95,1889.5,No,"Write a realistic customer feedback based on this profile:
+Churn: No
+Tenure: 34 months
+Contract type: One year
+Monthly Charges: $56.95
+Internet Service: DSL
+Payment Method: Mailed check","I have been a customer with this company for over two and a half years now and I have been very satisfied with their service. The DSL internet has been reliable and the monthly charges are reasonable at $56.95. I prefer to pay by mailing in a check and have never had any issues with my payments. Overall, I have no complaints and would recommend this company to others looking for internet service."
+3668-QPYBK,Male,0,No,No,2,Yes,No,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Mailed check,53.85,108.15,Yes,"Write a realistic customer feedback based on this profile:
+Churn: Yes
+Tenure: 2 months
+Contract type: Month-to-month
+Monthly Charges: $53.85
+Internet Service: DSL
+Payment Method: Mailed check","I recently signed up for DSL internet service with this provider two months ago on a month-to-month contract. Unfortunately, I have already decided to churn and switch to a different provider. The monthly charges of $53.85 were reasonable, but I found the internet service to be unreliable and slow. Additionally, having to mail in a check for payment was inconvenient and outdated. I would not recommend this provider to others looking for reliable and convenient internet service."
+7795-CFOCW,Male,0,No,No,45,No,No phone service,DSL,Yes,No,Yes,Yes,No,No,One year,No,Bank transfer (automatic),42.3,1840.75,No,"Write a realistic customer feedback based on this profile:
+Churn: No
+Tenure: 45 months
+Contract type: One year
+Monthly Charges: $42.3
+Internet Service: DSL
+Payment Method: Bank transfer (automatic)","I have been a loyal customer with this company for 45 months now and I am very satisfied with the service they provide. The monthly charges are reasonable at $42.3 and I appreciate the convenience of automatic bank transfer for payment. The DSL internet service has been reliable and meets my needs. Overall, I have had a positive experience with this company and have no plans to churn in the near future."
+9237-HQITU,Female,0,No,No,2,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,70.7,151.65,Yes,"Write a realistic customer feedback based on this profile:
+Churn: Yes
+Tenure: 2 months
+Contract type: Month-to-month
+Monthly Charges: $70.7
+Internet Service: Fiber optic
+Payment Method: Electronic check","I recently switched to this fiber optic internet service provider two months ago on a month-to-month contract. The monthly charges of $70.7 seemed reasonable at first, but unfortunately I have experienced frequent outages and slow speeds. The payment method of electronic check has been convenient, but I am disappointed with the overall service. I have decided to churn and look for a more reliable internet provider."
+9305-CDSKC,Female,0,No,No,8,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,99.65,820.5,Yes,"Write a realistic customer feedback based on this profile:
+Churn: Yes
+Tenure: 8 months
+Contract type: Month-to-month
+Monthly Charges: $99.65
+Internet Service: Fiber optic
+Payment Method: Electronic check","""I recently decided to churn from this internet service provider after 8 months of being a customer. The monthly charges of $99.65 for fiber optic internet were reasonable, but I found the service to be inconsistent and unreliable. The payment method of electronic check was convenient, but ultimately I was not satisfied with the overall experience. I will be looking for a new provider that can offer more reliable service."""
+1452-KIOVK,Male,0,No,Yes,22,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),89.1,1949.4,No,"Write a realistic customer feedback based on this profile:
+Churn: No
+Tenure: 22 months
+Contract type: Month-to-month
+Monthly Charges: $89.1
+Internet Service: Fiber optic
+Payment Method: Credit card (automatic)","I have been a customer with this company for 22 months now and have been extremely satisfied with the service. The fiber optic internet service is fast and reliable, and I have had no issues with connectivity. The automatic credit card payment method is convenient and ensures that my bill is always paid on time. The monthly charge of $89.1 is reasonable for the quality of service I receive. Overall, I have no complaints and would highly recommend this company to others."
+6713-OKOMC,Female,0,No,No,10,No,No phone service,DSL,Yes,No,No,No,No,No,Month-to-month,No,Mailed check,29.75,301.9,No,"Write a realistic customer feedback based on this profile:
+Churn: No
+Tenure: 10 months
+Contract type: Month-to-month
+Monthly Charges: $29.75
+Internet Service: DSL
+Payment Method: Mailed check","I have been a customer with this company for 10 months now and I am very satisfied with the DSL internet service they provide. The monthly charges are affordable at $29.75 and I appreciate the flexibility of the month-to-month contract. I prefer to pay by mailing a check and have had no issues with the billing process. Overall, I have had a positive experience with this company and have no intentions of churning."
+7892-POOKP,Female,0,Yes,No,28,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,104.8,3046.05,Yes,"Write a realistic customer feedback based on this profile:
+Churn: Yes
+Tenure: 28 months
+Contract type: Month-to-month
+Monthly Charges: $104.8
+Internet Service: Fiber optic
+Payment Method: Electronic check","I recently decided to cancel my service after 28 months with the company. While I appreciated the fast and reliable fiber optic internet service provided, I found that the monthly charges of $104.80 were becoming too expensive for my budget. The ability to pay with an electronic check was convenient, but ultimately I had to switch to a more affordable option. I would consider returning in the future if there are more competitive pricing options available."
+6388-TABGU,Male,0,No,Yes,62,Yes,No,DSL,Yes,Yes,No,No,No,No,One year,No,Bank transfer (automatic),56.15,3487.95,No,"Write a realistic customer feedback based on this profile:
+Churn: No
+Tenure: 62 months
+Contract type: One year
+Monthly Charges: $56.15
+Internet Service: DSL
+Payment Method: Bank transfer (automatic)","I have been a customer with this DSL provider for over five years now and I have been satisfied with the service overall. The automatic bank transfer for payment has been convenient and hassle-free. The monthly charges of $56.15 are reasonable for the internet service I receive. I appreciate the consistency of the service and have not experienced any issues that would lead me to consider churning to a different provider. Overall, I am happy with my experience as a long-term customer."
+9763-GRSKD,Male,0,Yes,Yes,13,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Mailed check,49.95,587.45,No,"Write a realistic customer feedback based on this profile:
+Churn: No
+Tenure: 13 months
+Contract type: Month-to-month
+Monthly Charges: $49.95
+Internet Service: DSL
+Payment Method: Mailed check","I have been a customer with this internet provider for 13 months now and I am overall satisfied with the service. The monthly charges of $49.95 for DSL internet are reasonable and the speed is sufficient for my needs. I appreciate the flexibility of the month-to-month contract as it allows me to easily make changes if needed. The only downside is that I have to pay by mailed check, which can be a bit inconvenient. Overall, I have had a positive experience and have not experienced any issues that would make me consider switching providers."
+7469-LKBCI,Male,0,No,No,16,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),18.95,326.8,No,"Write a realistic customer feedback based on this profile:
+Churn: No
+Tenure: 16 months
+Contract type: Two year
+Monthly Charges: $18.95
+Internet Service: No
+Payment Method: Credit card (automatic)","I have been a customer with this company for 16 months now and I am happy to say that I have not experienced any issues with their service. The monthly charges of $18.95 are affordable and the automatic credit card payment method makes it convenient for me to pay my bills on time. Even though I do not have internet service with them, I have been satisfied with the overall customer experience. I am looking forward to continuing my contract with them for the remaining duration."
+8091-TTVAX,Male,0,Yes,No,58,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,One year,No,Credit card (automatic),100.35,5681.1,No,"Write a realistic customer feedback based on this profile:
+Churn: No
+Tenure: 58 months
+Contract type: One year
+Monthly Charges: $100.35
+Internet Service: Fiber optic
+Payment Method: Credit card (automatic)","I have been a customer with this fiber optic internet service provider for 58 months now and I have been very satisfied with the service. The connection is fast and reliable, and I have never experienced any issues with my internet connection. The monthly charges of $100.35 are reasonable for the quality of service that I receive. I appreciate the convenience of automatic credit card payments, which makes it easy to manage my bill. Overall, I have no complaints and would recommend this provider to others."
+0280-XJGEX,Male,0,No,No,49,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),103.7,5036.3,Yes,"Write a realistic customer feedback based on this profile:
+Churn: Yes
+Tenure: 49 months
+Contract type: Month-to-month
+Monthly Charges: $103.7
+Internet Service: Fiber optic
+Payment Method: Bank transfer (automatic)","I recently decided to switch internet providers after being with my previous provider for almost four years. While the fiber optic internet service was reliable and fast, the monthly charges of $103.70 were a bit steep for me, especially since I was on a month-to-month contract. The automatic bank transfer payment method was convenient, but ultimately I decided to shop around for a more cost-effective option. Overall, I had a positive experience with the service itself, but the pricing ultimately led me to churn."
+5129-JLPIS,Male,0,No,No,25,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,105.5,2686.05,No,"Write a realistic customer feedback based on this profile:
+Churn: No
+Tenure: 25 months
+Contract type: Month-to-month
+Monthly Charges: $105.5
+Internet Service: Fiber optic
+Payment Method: Electronic check","I have been a customer with this company for 25 months now and I am very satisfied with the service. The fiber optic internet is fast and reliable, and I have had no issues with connectivity. The monthly charges of $105.5 are reasonable for the quality of service provided. I appreciate being able to pay with electronic check, as it is convenient and easy to manage. Overall, I have no complaints and am happy to continue with this service on a month-to-month basis."
+3655-SNQYZ,Female,0,Yes,Yes,69,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),113.25,7895.15,No,"Write a realistic customer feedback based on this profile:
+Churn: No
+Tenure: 69 months
+Contract type: Two year
+Monthly Charges: $113.25
+Internet Service: Fiber optic
+Payment Method: Credit card (automatic)","I have been a customer with this company for almost 6 years now and I have been extremely satisfied with their fiber optic internet service. The speed and reliability have been excellent, and I have never had any issues with connectivity. The automatic credit card payment method is convenient and hassle-free. Even though the monthly charges are a bit on the higher side at $113.25, I believe the quality of service justifies the cost. Overall, I am very happy with my experience and have no plans to churn anytime soon."
+8191-XWSZG,Female,0,No,No,52,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,20.65,1022.95,No,"Write a realistic customer feedback based on this profile:
+Churn: No
+Tenure: 52 months
+Contract type: One year
+Monthly Charges: $20.65
+Internet Service: No
+Payment Method: Mailed check","I have been a customer with this company for over four years now and I have never had any issues with their service. The monthly charges are very affordable at $20.65 and I appreciate the option to pay by mailed check. Even though I do not have internet service with them, I have been satisfied with the quality of their customer service and overall experience. I am happy to say that I have not experienced any reason to consider churning from this company."
+9959-WOFKT,Male,0,No,Yes,71,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic),106.7,7382.25,No,"Write a realistic customer feedback based on this profile:
+Churn: No
+Tenure: 71 months
+Contract type: Two year
+Monthly Charges: $106.7
+Internet Service: Fiber optic
+Payment Method: Bank transfer (automatic)","I have been a customer with this company for over 6 years now and I am extremely satisfied with the service I have received. The fiber optic internet service has been reliable and fast, and I have had no issues with connectivity. The automatic bank transfer for payment has been convenient and hassle-free. The monthly charges of $106.7 for the two-year contract are reasonable for the quality of service provided. Overall, I would highly recommend this company to others looking for a reliable internet service provider."
+4190-MFLUW,Female,0,Yes,Yes,10,Yes,No,DSL,No,No,Yes,Yes,No,No,Month-to-month,No,Credit card (automatic),55.2,528.35,Yes,"Write a realistic customer feedback based on this profile:
+Churn: Yes
+Tenure: 10 months
+Contract type: Month-to-month
+Monthly Charges: $55.2
+Internet Service: DSL
+Payment Method: Credit card (automatic)","I have been a customer with this internet service provider for 10 months on a month-to-month contract with automatic credit card payments. Unfortunately, I have decided to churn due to the unreliable DSL internet service. The monthly charges of $55.2 were reasonable, but the frequent outages and slow speeds were not worth the cost. I would recommend looking into other internet service providers for more reliable service."
+4183-MYFRB,Female,0,No,No,21,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,90.05,1862.9,No,"Write a realistic customer feedback based on this profile:
+Churn: No
+Tenure: 21 months
+Contract type: Month-to-month
+Monthly Charges: $90.05
+Internet Service: Fiber optic
+Payment Method: Electronic check","I have been a customer with this company for 21 months and have been satisfied with the fiber optic internet service. The monthly charges of $90.05 are reasonable for the speed and reliability of the connection. I appreciate the convenience of paying with electronic check and have had no issues with billing or service interruptions. Overall, I am happy with my experience and have no plans to switch providers."
+8779-QRDMV,Male,1,No,No,1,No,No phone service,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,39.65,39.65,Yes,"Write a realistic customer feedback based on this profile:
+Churn: Yes
+Tenure: 1 months
+Contract type: Month-to-month
+Monthly Charges: $39.65
+Internet Service: DSL
+Payment Method: Electronic check","""I recently signed up for DSL internet service with this provider on a month-to-month contract. After just one month, I decided to cancel due to slow and unreliable internet speeds. The monthly charges of $39.65 were reasonable, but I expected better performance for the price. I also found the payment method of electronic check to be convenient. Overall, I was disappointed with the service and chose to churn after only one month."""
+1680-VDCWW,Male,0,Yes,No,12,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),19.8,202.25,No,"Write a realistic customer feedback based on this profile:
+Churn: No
+Tenure: 12 months
+Contract type: One year
+Monthly Charges: $19.8
+Internet Service: No
+Payment Method: Bank transfer (automatic)","I have been a customer with this company for 12 months now and I am pleased to say that I have had no issues with churn. The monthly charges of $19.8 are affordable and the automatic bank transfer payment method is convenient for me. However, I do wish that internet service was offered as part of my contract. Overall, I am satisfied with my experience as a customer."
+1066-JKSGK,Male,0,No,No,1,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,20.15,20.15,Yes,"Write a realistic customer feedback based on this profile:
+Churn: Yes
+Tenure: 1 months
+Contract type: Month-to-month
+Monthly Charges: $20.15
+Internet Service: No
+Payment Method: Mailed check","I recently signed up for internet service with this company on a month-to-month basis. Unfortunately, after just one month, I decided to cancel due to some personal reasons. I found the monthly charges of $20.15 to be reasonable, but I was disappointed to find out that they do not offer internet service in my area. I also found it inconvenient that the only payment method available was to mail a check. Overall, my experience as a customer was short-lived but somewhat frustrating."
+3638-WEABW,Female,0,Yes,No,58,Yes,Yes,DSL,No,Yes,No,Yes,No,No,Two year,Yes,Credit card (automatic),59.9,3505.1,No,"Write a realistic customer feedback based on this profile:
+Churn: No
+Tenure: 58 months
+Contract type: Two year
+Monthly Charges: $59.9
+Internet Service: DSL
+Payment Method: Credit card (automatic)","I have been a loyal customer with this company for almost 5 years now and I have had a positive experience overall. The DSL internet service has been reliable and I have not experienced any major issues with it. The monthly charges of $59.9 are reasonable for the service provided. I appreciate the convenience of having my payments automatically deducted from my credit card each month. Overall, I am satisfied with the service and have no complaints."
+6322-HRPFA,Male,0,Yes,Yes,49,Yes,No,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,No,Credit card (automatic),59.6,2970.3,No,"Write a realistic customer feedback based on this profile:
+Churn: No
+Tenure: 49 months
+Contract type: Month-to-month
+Monthly Charges: $59.6
+Internet Service: DSL
+Payment Method: Credit card (automatic)","I have been a customer of this DSL internet service provider for nearly four years now and I have been very satisfied with their service. The monthly charges are reasonable at $59.6 and I appreciate the convenience of automatic credit card payments. The internet connection has been reliable and I have had no issues with downtime. Overall, I have no complaints and would recommend this provider to others looking for a reliable and affordable internet service."
+6865-JZNKO,Female,0,No,No,30,Yes,No,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),55.3,1530.6,No,"Write a realistic customer feedback based on this profile:
+Churn: No
+Tenure: 30 months
+Contract type: Month-to-month
+Monthly Charges: $55.3
+Internet Service: DSL
+Payment Method: Bank transfer (automatic)","I have been a customer with this company for 30 months now and I have been very satisfied with their service. The monthly charges of $55.3 for DSL internet are very reasonable and the automatic bank transfer payment method makes it convenient for me to pay my bill on time. I have never experienced any issues with my internet service and have had no reason to consider churning to another provider. Overall, I am happy with the service I am receiving and would recommend this company to others."
+6467-CHFZW,Male,0,Yes,Yes,47,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,99.35,4749.15,Yes,"Write a realistic customer feedback based on this profile:
+Churn: Yes
+Tenure: 47 months
+Contract type: Month-to-month
+Monthly Charges: $99.35
+Internet Service: Fiber optic
+Payment Method: Electronic check","I have been a customer with this company for almost four years now, but I have decided to churn and cancel my service. The monthly charges of $99.35 for fiber optic internet were reasonable, but I have found a better deal with another provider. The month-to-month contract type was convenient for me, but I have been having issues with the electronic check payment method. Overall, I have had a satisfactory experience with the internet service itself, but I ultimately decided to switch due to cost and payment method issues."
+8665-UTDHZ,Male,0,Yes,Yes,1,No,No phone service,DSL,No,Yes,No,No,No,No,Month-to-month,No,Electronic check,30.2,30.2,Yes,"Write a realistic customer feedback based on this profile:
+Churn: Yes
+Tenure: 1 months
+Contract type: Month-to-month
+Monthly Charges: $30.2
+Internet Service: DSL
+Payment Method: Electronic check","I recently signed up for DSL internet service with this provider on a month-to-month contract. Unfortunately, after just one month, I decided to switch to a different provider due to slow and unreliable internet speeds. The monthly charges were reasonable at $30.2, and I appreciated the convenience of paying with an electronic check. However, the overall service did not meet my expectations and I ultimately chose to churn."
+5248-YGIJN,Male,0,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),90.25,6369.45,No,"Write a realistic customer feedback based on this profile:
+Churn: No
+Tenure: 72 months
+Contract type: Two year
+Monthly Charges: $90.25
+Internet Service: DSL
+Payment Method: Credit card (automatic)","I have been a customer with this company for 6 years now and I have been very satisfied with the service overall. The internet service provided through DSL has been reliable and consistent, with few interruptions. The automatic credit card payment method has made bill-paying convenient and hassle-free. Although the monthly charges are a bit on the higher side at $90.25, I feel that the quality of service justifies the cost. Overall, I have no complaints and would recommend this company to others."

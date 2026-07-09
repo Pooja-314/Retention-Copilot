@@ -1,0 +1,84 @@
+# =========================
+# Python bytecode / cache
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# IDE / editor files
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Environment / secrets
+# =========================
+.env
+*.env
+credentials.json
+config.yaml
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Databases / runtime app state
+# =========================
+*.db
+outputs/prediction_history.db
+
+# =========================
+# Jupyter / notebook artifacts
+# =========================
+*.ipynb_checkpoints
+
+# =========================
+# Temporary / generated output files
+# =========================
+outputs/*.csv
+outputs/*.xlsx
+outputs/*.json
+outputs/*.txt
+outputs/*.pdf
+
+# Optional temp subfolders
+outputs/temp/
+outputs/data/temp/
+outputs/models_evaluation/temp/
+outputs/models_visuals/temp/
+
+# =========================
+# Keep selected outputs if needed
+# Uncomment these only if you want
+# specific generated artifacts tracked
+# =========================
+# !outputs/models_visuals/**/*.png
+# !outputs/models_evaluation/*.json
+# !outputs/dl_training_log.csv
+
+# =========================
+# Keep model artifacts tracked
+# =========================
+!models/
+!models/**
